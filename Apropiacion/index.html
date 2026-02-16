@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document Object Model - DOM</title>
+</head>
+<body>
+    <h2>Registro de Tareas</h2>
+    <form>
+        <fieldset>
+            <div>
+                <label>Nombre</label>
+                <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+            </div>
+            <div>
+                <label>Descripción</label>
+                <textarea id="cuerpo" placeholder="Ingresa una descripción"></textarea>
+            </div>
+            <button>Guardar</button>
+        </fieldset>
+    </form> 
+    <div id="tareas"></div>
+    <script src="app.js"></script>
+</body>
+</html>

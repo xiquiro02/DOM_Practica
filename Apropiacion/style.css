@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2{
+    text-align: center;
+    margin-top: 18px;
+    margin-bottom: 18px;
+    color: red;
+}
+
+
+form{
+    background-color: aquamarine;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+}
+
+fieldset{
+    width: 100%;
+    border: 5px solid blue;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+form div {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    border-radius: 2px solid #333;
+    border-radius: 4px;
+}
+
+textarea{
+    width: 100%;
+    padding: 8px;
+    border-radius: 2px solid #333;
+    border-radius: 4px;
+    resize: none;
+    height: 80px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    background-color: #2f9ce9;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #e84fc7;
+}
+
+.error {
+    border: 2px solid red;
+}
+
+#tareas {
+    max-width: 400px;
+    margin: 30px auto;
+    background-color: #a6f4d7;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+
+#tareas p {
+    background-color: #fcc4fa;
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    color: #000000;
+}
+
